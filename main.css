@@ -1,0 +1,834 @@
+/* Thème Mondial Relay - Charte officielle */
+:root {
+    --mr-bordeaux: #9e1b4e;
+    --mr-bordeaux-dark: #7a1640;
+    --mr-white: #fff;
+    --mr-gray: #f5f5f5;
+    --mr-text: #222;
+    --mr-border-radius: 10px;
+    --mr-shadow: 0 2px 8px rgba(158,27,78,0.07);
+    --mr-transition: 0.2s;
+}
+
+body {
+    font-family: 'Inter', Arial, sans-serif;
+    background: var(--mr-gray);
+    color: var(--mr-text);
+    font-size: 16px;
+    margin: 0;
+    padding: 0;
+}
+
+/* Header Mondial Relay */
+.header-top {
+    background: var(--mr-white);
+    width: 100%;
+    height: 120px;
+    padding: 0 40px 0 32px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.header-top .d-flex.align-items-center {
+    height: 100%;
+}
+.header-top img {
+    display: block;
+    height: 72px;
+    width: auto;
+}
+.header-bottom {
+    background: var(--mr-bordeaux);
+    height: 64px;
+    padding: 0 40px 0 32px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 32px;
+}
+.header-nav-link {
+    color: var(--mr-bordeaux);
+    font-weight: 500;
+    font-size: 1.15rem;
+    background: none;
+    border: none;
+    transition: color var(--mr-transition);
+    text-decoration: none;
+    padding: 0 8px;
+}
+.header-nav-link:hover,
+.header-nav-link.active {
+    color: var(--mr-bordeaux-dark);
+    text-decoration: underline;
+}
+.btn-pro {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    color: #9e1b4e !important;
+    border: 2px solid #9e1b4e !important;
+    background: transparent !important;
+    border-radius: 18px !important;
+    font-weight: 700 !important;
+    font-size: 1.35rem !important;
+    font-family: 'Inter', Arial, sans-serif !important;
+    padding: 14px 40px !important;
+    min-height: 48px !important;
+    min-width: 200px !important;
+    transition: background 0.2s, color 0.2s, box-shadow 0.2s;
+    text-decoration: none !important;
+    box-shadow: none !important;
+    letter-spacing: 0.01em;
+}
+.btn-pro:hover, .btn-pro:focus {
+    background: #9e1b4e !important;
+    color: #fff !important;
+    border-color: #9e1b4e !important;
+    text-decoration: none !important;
+}
+.header-bottom a {
+    color: var(--mr-white);
+    font-size: 1.08rem;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    font-weight: 500;
+    transition: color var(--mr-transition);
+}
+.header-bottom a:hover {
+    color: var(--mr-bordeaux-dark);
+}
+
+/* Container principal */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 24px;
+}
+
+.main-content {
+    padding: 48px 0;
+    background: var(--mr-gray);
+    min-height: calc(100vh - 120px);
+}
+
+/* Cards */
+.card {
+    background: var(--mr-white);
+    border-radius: var(--mr-border-radius);
+    box-shadow: var(--mr-shadow);
+    border: 1px solid #ececec;
+    overflow: hidden;
+    transition: box-shadow var(--mr-transition);
+}
+.card:hover {
+    box-shadow: 0 4px 16px rgba(158,27,78,0.12);
+}
+.card-header {
+    padding: 24px 32px;
+    border-bottom: 1px solid #ececec;
+    background: var(--mr-white);
+}
+.card-title {
+    font-size: 2rem;
+    font-weight: 700;
+    color: var(--mr-bordeaux);
+    margin: 0 0 16px 0;
+}
+.card-body {
+    padding: 32px;
+}
+.card-footer {
+    padding: 24px 32px;
+    border-top: 1px solid #ececec;
+    background: var(--mr-gray);
+}
+
+/* Boutons génériques */
+.btn, .btn-main {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 12px 24px;
+    border-radius: var(--mr-border-radius);
+    font-weight: 600;
+    font-size: 16px;
+    text-decoration: none;
+    border: none;
+    cursor: pointer;
+    transition: background var(--mr-transition), color var(--mr-transition);
+    background: var(--mr-bordeaux);
+    color: var(--mr-white);
+}
+.btn:hover, .btn:focus, .btn-main:hover, .btn-main:focus {
+    background: var(--mr-bordeaux-dark);
+    color: var(--mr-white);
+}
+.btn-secondary {
+    background: var(--mr-white);
+    color: var(--mr-bordeaux);
+    border: 2px solid var(--mr-bordeaux);
+}
+.btn-secondary:hover, .btn-secondary:focus {
+    background: var(--mr-bordeaux);
+    color: var(--mr-white);
+}
+
+/* Formulaires */
+.form-group {
+    margin-bottom: 24px;
+}
+.form-label {
+    display: block;
+    font-weight: 600;
+    color: var(--mr-bordeaux);
+    margin-bottom: 8px;
+    font-size: 15px;
+}
+.form-control {
+    width: 100%;
+    padding: 14px;
+    border: 1.5px solid #ececec;
+    border-radius: var(--mr-border-radius);
+    font-size: 16px;
+    background: var(--mr-white);
+    transition: border var(--mr-transition), box-shadow var(--mr-transition);
+    margin-bottom: 10px;
+}
+.form-control:focus {
+    outline: none;
+    border-color: var(--mr-bordeaux);
+    box-shadow: 0 0 0 2px rgba(158,27,78,0.08);
+    background: #fff;
+}
+.form-control::placeholder {
+    color: #bbb;
+}
+.form-control.error {
+    border-color: #e74c3c;
+}
+.form-control.success {
+    border-color: #27ae60;
+}
+
+/* Alertes */
+.alert {
+    padding: 16px 20px;
+    border-radius: var(--mr-border-radius);
+    margin-bottom: 24px;
+    border: 1px solid;
+    font-size: 15px;
+}
+.alert-info {
+    background: #e3f2fd;
+    border-color: #2196f3;
+    color: #1976d2;
+}
+.alert-success {
+    background: #e8f5e9;
+    border-color: #27ae60;
+    color: #219150;
+}
+.alert-warning {
+    background: #fff3e0;
+    border-color: #ff9800;
+    color: #e65100;
+}
+.alert-error {
+    background: #ffebee;
+    border-color: #e74c3c;
+    color: #c62828;
+}
+
+/* Badges */
+.badge {
+    display: inline-flex;
+    align-items: center;
+    padding: 0.35em 0.7em;
+    border-radius: 20px;
+    font-size: 0.95em;
+    font-weight: 600;
+    background: var(--mr-bordeaux);
+    color: var(--mr-white);
+}
+.badge-secondary {
+    background: #ececec;
+    color: var(--mr-bordeaux);
+}
+
+/* Footer Mondial Relay amélioré */
+.footer {
+    background: var(--mr-bordeaux);
+    color: var(--mr-white);
+    padding: 48px 0 24px;
+    margin-top: 80px;
+    font-family: 'Inter', Arial, sans-serif;
+}
+.footer-title {
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: var(--mr-white);
+    margin-bottom: 14px;
+    letter-spacing: 0.01em;
+}
+.footer a {
+    color: #fff;
+    text-decoration: none;
+    transition: color 0.2s;
+    font-size: 1rem;
+}
+.footer a:hover {
+    color: #f8dbe8;
+    text-decoration: underline;
+}
+.footer-social a {
+    color: #fff;
+    margin-right: 10px;
+    font-size: 1.3rem;
+    transition: color 0.2s;
+}
+.footer-social a:last-child { margin-right: 0; }
+.footer-social a:hover { color: #f8dbe8; }
+.footer-payments img {
+    vertical-align: middle;
+    margin-right: 4px;
+    background: #fff;
+    border-radius: 4px;
+    padding: 2px;
+}
+.footer-payments img:last-child { margin-right: 0; }
+.footer-payments span, .footer-payments a {
+    font-size: 1rem;
+}
+.footer-top ul {
+    padding-left: 0;
+    margin-bottom: 0;
+}
+.footer-top li {
+    margin-bottom: 6px;
+}
+.footer-top li:last-child {
+    margin-bottom: 0;
+}
+.footer-bottom {
+    border-top: 1px solid #b85a86;
+    padding-top: 24px;
+    text-align: center;
+    color: #f8dbe8;
+    font-size: 14px;
+    margin-top: 32px;
+}
+/* Fausse case Trustpilot */
+.footer .fake-trustpilot {
+    width: 180px;
+    height: 80px;
+    background: #eee;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #bbb;
+    font-weight: 600;
+    font-size: 1.1rem;
+    margin-top: 8px;
+}
+@media (max-width: 991px) {
+    .footer-top .row > div {
+        margin-bottom: 24px;
+    }
+    .footer-top .col-md-3, .footer-top .col-md-2 {
+        flex: 0 0 50%;
+        max-width: 50%;
+    }
+}
+@media (max-width: 767.98px) {
+    .footer-top.container {
+        padding-left: 8px;
+        padding-right: 8px;
+    }
+    .footer .row {
+        display: flex;
+        flex-wrap: wrap;
+    }
+    .footer .col-6, .footer .col-md-2 {
+        width: 50% !important;
+        max-width: 50% !important;
+        flex: 0 0 50% !important;
+        display: inline-block;
+        box-sizing: border-box;
+        padding-left: 8px;
+        padding-right: 8px;
+    }
+    .footer .col-md-3, .footer .col-12 {
+        width: 100% !important;
+        max-width: 100% !important;
+        flex: 0 0 100% !important;
+        display: block;
+        box-sizing: border-box;
+        padding-left: 8px;
+        padding-right: 8px;
+    }
+    .footer-social, .footer-payments {
+        justify-content: center !important;
+        margin: 0 0 12px 0 !important;
+        flex-wrap: wrap;
+    }
+    .footer-payments img {
+        margin-bottom: 6px;
+    }
+    .footer-title {
+        margin-bottom: 8px;
+        font-size: 1.1rem;
+        text-align: center;
+    }
+    .footer-bottom {
+        text-align: center;
+        font-size: 0.95rem;
+        padding: 12px 0;
+    }
+    .footer ul {
+        padding-left: 0;
+        margin-bottom: 12px;
+    }
+    .footer ul li {
+        margin-bottom: 6px;
+    }
+    .footer img {
+        margin-left: auto;
+        margin-right: auto;
+        display: block;
+    }
+}
+
+/* Titres */
+h1, h2, h3, h4, h5, h6 {
+    color: var(--mr-bordeaux);
+    font-weight: 700;
+    margin: 0 0 16px 0;
+    line-height: 1.2;
+}
+
+/* Utilitaires */
+.text-center { text-align: center; }
+.text-right { text-align: right; }
+.text-left { text-align: left; }
+.mt-0 { margin-top: 0; }
+.mt-1 { margin-top: 8px; }
+.mt-2 { margin-top: 16px; }
+.mt-3 { margin-top: 24px; }
+.mt-4 { margin-top: 32px; }
+.mt-5 { margin-top: 48px; }
+.mb-0 { margin-bottom: 0; }
+.mb-1 { margin-bottom: 8px; }
+.mb-2 { margin-bottom: 16px; }
+.mb-3 { margin-bottom: 24px; }
+.mb-4 { margin-bottom: 32px; }
+.mb-5 { margin-bottom: 48px; }
+.p-0 { padding: 0; }
+.p-1 { padding: 8px; }
+.p-2 { padding: 16px; }
+.p-3 { padding: 24px; }
+.p-4 { padding: 32px; }
+.p-5 { padding: 48px; }
+.d-flex { display: flex; }
+.d-block { display: block; }
+.d-inline { display: inline; }
+.d-inline-block { display: inline-block; }
+.w-100 { width: 100%; }
+.h-100 { height: 100%; }
+
+/* Responsive */
+@media (max-width: 991px) {
+    .header-top, .header-bottom {
+        padding-left: 12px;
+        padding-right: 12px;
+    }
+    .header-nav {
+        gap: 18px !important;
+    }
+}
+@media (max-width: 767.98px) {
+    .header-top,
+    .header-bottom {
+        display: none !important;
+        height: 0 !important;
+        overflow: hidden !important;
+        padding: 0 !important;
+        margin: 0 !important;
+    }
+    .header-mobile {
+        display: flex !important;
+    }
+}
+@media (min-width: 768px) {
+    .header-mobile {
+        display: none !important;
+    }
+}
+@media (max-width: 767px) {
+    .header-top, .header-bottom {
+        flex-direction: column;
+        align-items: flex-start;
+        min-height: unset;
+        padding: 8px 8px;
+    }
+    .header-nav {
+        flex-direction: column;
+        gap: 8px !important;
+    }
+    .main-content {
+        padding: 16px 0;
+    }
+    .card-body, .card-header, .card-footer {
+        padding: 16px !important;
+    }
+    .footer {
+        padding: 24px 0 12px;
+    }
+}
+
+/* =====================
+   Page Explication Mondial Relay
+   ===================== */
+.explain-page-bg {
+    background: var(--mr-gray);
+    min-height: 100vh;
+    padding: 48px 0 0 0;
+}
+.explain-card {
+    border-radius: 18px;
+    background: var(--mr-white);
+    border: 1px solid #e0e0e0;
+    box-shadow: 0 4px 24px 0 rgba(158,27,78,0.08);
+    overflow: hidden;
+}
+.explain-card-header {
+    border-radius: 18px 18px 0 0;
+    background: var(--mr-white);
+    padding: 1.2rem 1.5rem 0.7rem 1.5rem;
+    border: none;
+}
+.explain-card-title {
+    color: var(--mr-bordeaux);
+    font-weight: 700;
+    font-family: 'Inter', Arial, sans-serif;
+    font-size: 1.7rem;
+    margin-bottom: 0.5rem;
+}
+.explain-card-subtitle {
+    font-size: 1rem;
+    color: #757575;
+    margin-bottom: 0.5rem;
+}
+.explain-motif {
+    background: #e3f2fd;
+    border: 1px solid #2196f3;
+    color: #1976d2;
+    border-radius: 8px;
+    font-size: 0.98rem;
+    padding: 8px 12px;
+    margin: 18px 0 10px 0;
+}
+.explain-motif strong { color: #0066CC; }
+.explain-card-body {
+    background: var(--mr-white);
+    color: #212121;
+    border-radius: 0 0 18px 18px;
+    padding: 1.5rem;
+}
+.explain-alert {
+    background: #f8dbe8;
+    border: 1.5px solid #9e1b4e;
+    color: #9e1b4e;
+    border-radius: 8px;
+    font-size: 0.98rem;
+    padding: 0.7rem 1rem;
+    margin-bottom: 1.2rem;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+.explain-alert i { color: #9e1b4e !important; }
+.explain-steps {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: var(--mr-gray);
+    border-radius: 10px;
+    padding: 16px 8px;
+    color: #212121;
+    font-size: 0.98rem;
+    margin-bottom: 32px;
+    gap: 0;
+}
+.explain-step {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.explain-step-badge {
+    width: 28px;
+    height: 28px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    font-size: 0.98rem;
+    font-weight: 600;
+    margin: 0 auto;
+}
+.explain-step-badge.active, .explain-step-badge.done {
+    background: #9e1b4e;
+    color: #fff;
+    opacity: 1;
+}
+.explain-step-badge.inactive {
+    background: #fff;
+    color: #212121;
+    border: 1px solid #e0e0e0;
+}
+.explain-step-label {
+    margin-top: 8px;
+    min-height: 24px;
+    text-align: center;
+    color: #212121;
+    font-size: 0.97rem;
+}
+.explain-step-bar {
+    flex: 0 0 28px;
+    height: 3px;
+    border-radius: 2px;
+    margin-bottom: 10px;
+}
+.explain-step-bar.active {
+    background: #9e1b4e;
+}
+.explain-step-bar.inactive { background: #e0e0e0; }
+
+.explain-tracking-info {
+    margin-bottom: 24px;
+}
+.explain-tracking-num {
+    color: #212121;
+    font-size: 0.98rem;
+}
+.explain-tracking-num strong {
+    font-family: 'Inter', monospace, Arial, sans-serif;
+    font-size: 1.08rem;
+    letter-spacing: 0.04em;
+}
+.explain-status-card {
+    border-radius: 10px;
+    background: #f5f5f5;
+    color: #212121;
+    border: 1px solid #e0e0e0;
+    margin-bottom: 16px;
+}
+.explain-status-card .card-body {
+    padding: 1.2rem 1.2rem 1rem 1.2rem;
+}
+.explain-status-title {
+    color: #9e1b4e;
+    font-weight: 600;
+    font-size: 1.08rem;
+    margin-bottom: 0.5rem;
+}
+.explain-status-list {
+    color: #212121;
+    font-size: 0.98rem;
+    margin-bottom: 0;
+    padding-left: 18px;
+}
+.explain-info-alert {
+    background: #e3f2fd;
+    border: 1px solid #2196f3;
+    color: #1976d2;
+    border-radius: 8px;
+    font-size: 0.98rem;
+    padding: 0.7rem 1rem;
+    margin-bottom: 1.2rem;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+.explain-info-alert i { color: #9e1b4e !important; }
+.explain-btn {
+    background: #9e1b4e;
+    color: #fff;
+    font-weight: 700;
+    border-radius: 6px;
+    font-size: 1.05rem;
+    padding: 10px 0;
+    transition: background 0.2s;
+    border: none;
+    width: 100%;
+    margin-top: 16px;
+    box-shadow: 0 2px 8px rgba(158,27,78,0.07);
+    letter-spacing: 0.01em;
+}
+.explain-btn:hover, .explain-btn:focus {
+    background: #7a1640;
+    color: #fff;
+}
+@media (max-width: 767px) {
+    .explain-card, .explain-card-header, .explain-card-body {
+        border-radius: 12px !important;
+        padding: 1rem !important;
+    }
+    .explain-steps {
+        flex-direction: column;
+        gap: 8px;
+        padding: 12px 4px;
+    }
+    .explain-step-label { font-size: 0.95rem; }
+}
+
+/* ====== Paiement Mondial Relay ====== */
+.mondialrelay-bg-gradient {
+    background: linear-gradient(135deg, #f5f5f5 0%, #e3f2fd 100%);
+    min-height: 100vh;
+    padding-top: 40px;
+}
+.mondialrelay-form-card {
+    background: var(--mr-white);
+    border-radius: 22px;
+    box-shadow: 0 8px 32px rgba(33, 150, 243, 0.10), 0 1.5px 8px #2196f333;
+    max-width: 480px;
+    width: 100%;
+    margin: auto;
+    padding: 38px 32px 28px 32px;
+    border: 1.5px solid #e0e0e0;
+    position: relative;
+}
+.mondialrelay-secure-banner {
+    position: absolute;
+    top: -24px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #2196f3;
+    color: #fff;
+    font-weight: 700;
+    border-radius: 16px;
+    padding: 7px 28px;
+    font-size: 1.01rem;
+    box-shadow: 0 2px 8px #2196f322;
+    letter-spacing: 0.5px;
+    z-index: 2;
+}
+.mondialrelay-card-logos {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 18px;
+    justify-content: center;
+}
+.mondialrelay-card-logos img {
+    height: 28px;
+    width: auto;
+    filter: grayscale(0.2);
+}
+.mondialrelay-btn-main {
+    background: var(--mr-bordeaux);
+    color: #fff;
+    font-weight: 700;
+    border-radius: 8px;
+    font-size: 1.13rem;
+    padding: 15px 0;
+    width: 100%;
+    border: none;
+    margin-top: 18px;
+    box-shadow: 0 2px 8px #9e1b4e33;
+    transition: background 0.2s;
+}
+.mondialrelay-btn-main:hover {
+    background: var(--mr-bordeaux-dark);
+}
+.mondialrelay-form-card label {
+    color: #1976d2;
+    font-weight: 600;
+    margin-bottom: 4px;
+    font-size: 1.01rem;
+    display: block;
+}
+.mondialrelay-form-card input {
+    border-radius: 8px;
+    border: 1.5px solid #e0e0e0;
+    background: #f9f9f9;
+    padding: 12px 14px;
+    font-size: 1.08rem;
+    margin-bottom: 10px;
+    transition: border 0.2s;
+    width: 100%;
+}
+.mondialrelay-form-card input:focus {
+    border: 1.5px solid #2196f3;
+    outline: none;
+    background: #fff;
+}
+.mondialrelay-alert-warning {
+    background: #fff3e0;
+    border: 1px solid #ff9800;
+    color: #e65100;
+    border-radius: 8px;
+    padding: 10px 16px;
+    display: flex;
+    align-items: center;
+    font-size: 0.98rem;
+    margin-bottom: 18px;
+}
+.mondialrelay-alert-info {
+    background: #e3f2fd;
+    border: 1px solid #2196f3;
+    color: #1976d2;
+    border-radius: 8px;
+    padding: 10px 16px;
+    display: flex;
+    align-items: center;
+    font-size: 0.98rem;
+    margin-bottom: 18px;
+}
+.mondialrelay-form-row {
+    display: flex;
+    gap: 12px;
+}
+@media (max-width: 600px) {
+    .mondialrelay-form-card {
+        padding: 18px 6px 18px 6px;
+    }
+    .mondialrelay-secure-banner {
+        font-size: 0.95rem;
+        padding: 6px 10px;
+    }
+    .mondialrelay-form-row {
+        flex-direction: column;
+        gap: 0;
+    }
+}
+/* ====== Fin Paiement Mondial Relay ====== */
+
+.header-mobile {
+    background: #fff;
+    border-bottom: 1px solid #eee;
+}
+.header-mobile-icon {
+    color: #9e1b4e !important;
+    font-size: 1.7em;
+    padding: 0 10px;
+    display: flex;
+    align-items: center;
+}
+.header-mobile-logo img {
+    height: 40px;
+    max-width: 140px;
+    display: block;
+    margin: 0 auto;
+}
+@media (max-width: 767.98px) {
+    .header-mobile {
+        display: flex !important;
+        justify-content: space-between;
+        align-items: center;
+        height: 56px;
+        padding: 0 8px;
+    }
+} 

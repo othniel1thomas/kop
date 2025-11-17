@@ -1,0 +1,505 @@
+<html lang="EN"><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, shrink-to-fit=no">
+    <title>Mondial Relay : reprogrammation</title>
+    <link rel="shortcut icon" href="../app/assets/images/icon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.0/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap">
+    <link rel="stylesheet" href="../app/assets/css/styles.css">
+
+
+    <link rel="stylesheet" href="main.css">
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.0/dist/js/bootstrap.bundle.min.js"></script>
+</head>
+<body>
+    <header class="header">
+        <!-- Barre mobile (visible uniquement sur mobile) -->
+        <div class="header-mobile d-flex d-md-none align-items-center justify-content-between px-2" style="height:88px;">
+            <a href="#" class="header-mobile-icon">
+                <svg width="33" height="33" viewBox="0 0 33 33" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <rect x="7" y="10" width="19" height="1.5" rx="0.75" fill="#96154A"></rect>
+                  <rect x="7" y="16" width="19" height="1.5" rx="0.75" fill="#96154A"></rect>
+                  <rect x="7" y="22" width="19" height="1.5" rx="0.75" fill="#96154A"></rect>
+                </svg>
+            </a>
+            <a href="#" class="header-mobile-icon">
+                <svg width="33" height="33" viewBox="0 0 33 33" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M23.8299 14.665C23.8299 9.60331 19.7266 5.5 14.6649 5.5C9.60328 5.5 5.5 9.60331 5.5 14.665C5.5 19.7266 9.60328 23.8299 14.6649 23.8299Z" stroke="#96154A" stroke-width="1.3" stroke-linejoin="round"></path>
+                    <path d="M21.6782 20.5996L29.5001 28.4214" stroke="#96154A" stroke-width="1.3" stroke-linejoin="round"></path>
+                </svg>
+            </a>
+            <a href="/" class="mx-auto header-mobile-logo">
+                <img src="IMAGE/LogoMR.svg" alt="Mondial Relay" style="height:40px;">
+            </a>
+            <a href="#" class="header-mobile-icon">
+                <svg width="33" height="33" viewBox="0 0 33 33" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M28.5 15.6116H4.5" stroke="#96154A" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"></path>
+                    <path d="M5.95264 15.9031L9.47336 26.2827H23.6104L27.2428 15.6116" stroke="#96154A" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"></path>
+                    <path d="M9.36182 15.6115L15.2855 7.5" stroke="#96154A" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"></path>
+                    <path d="M23.6661 15.6115L17.6882 7.5" stroke="#96154A" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"></path>
+                </svg>
+            </a>
+            <a href="#" class="header-mobile-icon">
+                <svg width="33" height="33" viewBox="0 0 33 33" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M23.9795 27.4157H7.82494C7.65112 27.4157 7.48447 27.3458 7.36156 27.2214C7.23865 27.097 7.16962 26.9283 7.16962 26.7523V24.0406C7.13972 22.8611 7.34339 21.6875 7.76866 20.589C8.19393 19.4904 8.83217 18.4892 9.64577 17.6443C10.4594 16.7993 11.4318 16.1278 12.5059 15.6693C13.5799 15.2108 14.7337 14.9746 15.8994 14.9746C17.065 14.9746 18.2188 15.2108 19.2929 15.6693C20.3669 16.1278 21.3394 16.7993 22.153 17.6443C22.9666 18.4892 23.6048 19.4904 24.0301 20.589C24.4553 21.6875 24.6591 22.8611 24.6292 24.0406V26.7523C24.6299 26.8392 24.6137 26.9253 24.5814 27.0057C24.5491 27.0862 24.5013 27.1594 24.4409 27.2211C24.3805 27.2827 24.3086 27.3317 24.2294 27.3651C24.1502 27.3985 24.0653 27.4157 23.9795 27.4157ZM8.45738 26.0948H23.3011V24.0406C23.3011 23.0541 23.1092 22.0772 22.7362 21.1657C22.3632 20.2543 21.8165 19.4261 21.1273 18.7285C20.4381 18.0309 19.62 17.4775 18.7195 17.1C17.819 16.7225 16.8539 16.5281 15.8792 16.5281C14.9046 16.5281 13.9395 16.7225 13.039 17.1C12.1385 17.4775 11.3204 18.0309 10.6312 18.7285C9.94201 19.4261 9.39529 20.2543 9.02231 21.1657C8.64933 22.0772 8.45738 23.0541 8.45738 24.0406V26.0948Z" fill="#96154A"></path>
+                    <path d="M15.8579 13.9968C14.93 13.9968 14.0231 13.7183 13.2516 13.1965C12.4802 12.6748 11.8789 11.9332 11.5238 11.0655C11.1688 10.1979 11.0759 9.24313 11.2569 8.32203C11.4379 7.40093 11.8846 6.55485 12.5407 5.89077C13.1968 5.2267 14.0327 4.77446 14.9427 4.59124C15.8527 4.40803 16.7959 4.50205 17.6531 4.86145C18.5103 5.22084 19.2429 5.82945 19.7584 6.61032C20.2739 7.39119 20.549 8.30925 20.549 9.24839C20.5475 10.5073 20.0528 11.7141 19.1733 12.6043C18.2939 13.4945 17.1016 13.9952 15.8579 13.9968ZM15.8579 5.82094C15.1882 5.82094 14.5335 6.02196 13.9766 6.39857C13.4198 6.77518 12.9858 7.31047 12.7295 7.93676C12.4732 8.56304 12.4061 9.25219 12.5368 9.91705C12.6674 10.5819 12.99 11.1926 13.4636 11.672C13.9371 12.1513 14.5404 12.4777 15.1973 12.61C15.8541 12.7422 16.535 12.6744 17.1537 12.4149C17.7724 12.1555 18.3012 11.7162 18.6733 11.1526C19.0454 10.5889 19.244 9.92628 19.244 9.24839C19.2425 8.33985 18.8853 7.46895 18.2506 6.82651C17.6159 6.18408 16.7555 5.82248 15.8579 5.82094Z" fill="#96154A"></path>
+                </svg>
+            </a>
+        </div>
+        <!-- Première barre : blanche -->
+        <div class="header-top d-flex align-items-center justify-content-between">
+            <div class="d-flex align-items-center">
+                <a href="/" class="d-flex align-items-center">
+                    <img src="IMAGE/LogoMR.svg" alt="Mondial Relay" style="margin-right:10px;">
+                </a>
+            </div>
+            <nav class="header-nav d-none d-md-flex align-items-center">
+                <a href="#" class="header-nav-link">Parcel tracking</a>
+                <a href="#" class="header-nav-link">Parcel shipping</a>
+                <a href="#" class="header-nav-link">Relay Points®
+and Lockers</a>
+                <a href="#" class="header-nav-link">Help</a>
+            </nav>
+            <div class="d-flex align-items-center">
+                <a href="#" class="btn-pro">Pro Solutions</a>
+            </div>
+        </div>
+        <!-- Deuxième barre : bordeaux -->
+        <div class="header-bottom d-flex align-items-center justify-content-end">
+            <a href="#" class="d-flex align-items-center">
+                <i class="far fa-user" style="font-size:1.3em; margin-right:6px;"></i> <span class="d-none d-md-inline font-weight-bold">Login</span>
+            </a>
+            <a href="#" class="d-flex align-items-center"></a>
+            <a href="#" class="d-flex align-items-center">
+                <i class="fas fa-globe-europe" style="font-size:1.2em; margin-right:6px;"></i> <span class="d-none d-md-inline font-weight-bold">France</span>
+            </a>
+        </div>
+    </header>
+    <main class="main-content">
+        <div class="container"> 
+<style>
+/* Styles responsive spécifiques à la page explain */
+@media (max-width: 768px) {
+  .explain-page-bg {
+    padding: 10px !important;
+    margin: 0 !important;
+  }
+  
+  .explain-card {
+    margin: 0 !important;
+    border-radius: 12px !important;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1) !important;
+  }
+  
+  /* Forcer toutes les étapes à avoir la même hauteur */
+  .explain-steps > div {
+    height: 85px !important;
+    min-height: 85px !important;
+    max-height: 85px !important;
+  }
+  
+  .explain-card-header {
+    padding: 20px 16px 16px 16px !important;
+    text-align: center;
+  }
+  
+  .explain-card-title {
+    font-size: 1.4rem !important;
+    margin-bottom: 8px !important;
+  }
+  
+  .explain-card-subtitle {
+    font-size: 0.95rem !important;
+    margin-bottom: 12px !important;
+  }
+  
+  .explain-motif {
+    font-size: 0.9rem !important;
+    padding: 12px !important;
+    border-radius: 8px !important;
+    background: #f8f9fa !important;
+    border-left: 4px solid #9e1b4e !important;
+  }
+  
+  .explain-card-body {
+    padding: 16px !important;
+  }
+  
+  .explain-alert {
+    padding: 12px !important;
+    margin-bottom: 20px !important;
+    border-radius: 8px !important;
+    background: #fff3cd !important;
+    border: 1px solid #ffeaa7 !important;
+    display: flex !important;
+    align-items: flex-start !important;
+    gap: 10px !important;
+  }
+  
+  .explain-alert i {
+    color: #856404 !important;
+    font-size: 1.1rem !important;
+    margin-top: 2px !important;
+  }
+  
+  .explain-steps {
+    display: flex !important;
+    flex-direction: row !important;
+    flex-wrap: wrap !important;
+    gap: 8px !important;
+    margin: 20px 0 !important;
+    justify-content: space-between !important;
+  }
+  
+  .explain-step {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    justify-content: flex-start !important;
+    text-align: center !important;
+    gap: 8px !important;
+    padding: 12px 8px !important;
+    background: white !important;
+    border-radius: 8px !important;
+    border: 1px solid #e9ecef !important;
+    flex: 1 !important;
+    min-width: 0 !important;
+    min-height: 80px !important;
+    height: 80px !important;
+  }
+  
+  .explain-step-badge {
+    width: 30px !important;
+    height: 30px !important;
+    border-radius: 50% !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    font-weight: bold !important;
+    font-size: 0.9rem !important;
+  }
+  
+  .explain-step-badge.active {
+    background: #9e1b4e !important;
+    color: white !important;
+  }
+  
+  .explain-step-badge.inactive {
+    background: #e9ecef !important;
+    color: #6c757d !important;
+  }
+  
+  .explain-step-label {
+    font-size: 0.85rem !important;
+    font-weight: 500 !important;
+    line-height: 1.2 !important;
+    word-wrap: break-word !important;
+    overflow: hidden !important;
+    display: -webkit-box !important;
+    -webkit-line-clamp: 2 !important;
+    -webkit-box-orient: vertical !important;
+  }
+  
+  .explain-step-bar {
+    display: none !important;
+  }
+  
+  .explain-tracking-info {
+    margin: 20px 0 !important;
+  }
+  
+  .explain-tracking-num {
+    font-size: 0.9rem !important;
+    display: block !important;
+    margin-top: 8px !important;
+    margin-left: 0 !important;
+  }
+  
+  .explain-status-card {
+    background: white !important;
+    border-radius: 8px !important;
+    border: 1px solid #e9ecef !important;
+    margin: 16px 0 !important;
+  }
+  
+  .explain-status-title {
+    font-size: 1.1rem !important;
+    color: #9e1b4e !important;
+    margin-bottom: 12px !important;
+  }
+  
+  .explain-status-list {
+    font-size: 0.9rem !important;
+    line-height: 1.5 !important;
+    padding-left: 20px !important;
+  }
+  
+  .explain-status-list li {
+    margin-bottom: 8px !important;
+  }
+  
+  .explain-info-alert {
+    background: #e3f2fd !important;
+    border: 1px solid #bbdefb !important;
+    border-radius: 8px !important;
+    padding: 12px !important;
+    margin: 16px 0 !important;
+    display: flex !important;
+    align-items: flex-start !important;
+    gap: 10px !important;
+  }
+  
+  .explain-info-alert i {
+    color: #1976d2 !important;
+    margin-top: 2px !important;
+  }
+  
+  .explain-info-alert small {
+    font-size: 0.85rem !important;
+    color: #1565c0 !important;
+    line-height: 1.4 !important;
+  }
+  
+  .explain-btn {
+    width: 100% !important;
+    padding: 16px !important;
+    background: #9e1b4e !important;
+    color: white !important;
+    border: none !important;
+    border-radius: 8px !important;
+    font-size: 1.1rem !important;
+    font-weight: 600 !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 8px !important;
+    transition: background 0.2s !important;
+    margin-top: 20px !important;
+  }
+  
+  .explain-btn:hover {
+    background: #7a1640 !important;
+  }
+}
+
+@media (max-width: 480px) {
+  .explain-page-bg {
+    padding: 5px !important;
+  }
+  
+  .explain-card-header {
+    padding: 16px 12px 12px 12px !important;
+  }
+  
+  .explain-card-body {
+    padding: 12px !important;
+  }
+  
+  .explain-card-title {
+    font-size: 1.2rem !important;
+  }
+  
+  .explain-tracking-num {
+    font-size: 0.85rem !important;
+  }
+  
+  .explain-steps {
+    gap: 6px !important;
+  }
+  
+  .explain-step {
+    padding: 8px 4px !important;
+    height: 80px !important;
+    min-height: 80px !important;
+    max-height: 80px !important;
+  }
+  
+  .explain-steps > div {
+    height: 80px !important;
+    min-height: 80px !important;
+    max-height: 80px !important;
+  }
+  
+  .explain-step-badge {
+    width: 28px !important;
+    height: 28px !important;
+    font-size: 0.8rem !important;
+  }
+  
+  .explain-step-label {
+    font-size: 0.75rem !important;
+    line-height: 1.1 !important;
+  }
+}
+</style>
+
+<div class="explain-page-bg" style="background: #f5f5f5; min-height: 100vh; padding: 20px 0;">
+  <div class="row justify-content-center">
+    <div class="col-lg-6 col-md-8 col-sm-12">
+      <div class="explain-card" style="background: white; border-radius: 12px; box-shadow: 0 4px 12px rgba(0,0,0,0.1); margin: 0 auto; max-width: 600px;">
+        <div class="explain-card-header" style="padding: 24px 20px 20px 20px; border-bottom: 1px solid #e9ecef;">
+          <h3 class="explain-card-title" style="color: #9e1b4e; font-size: 1.6rem; font-weight: 700; margin-bottom: 12px; text-align: center;">Your parcel is being processed</h3>
+          <div class="explain-card-subtitle" style="color: #6c757d; font-size: 1rem; text-align: center; margin-bottom: 16px;">Access your parcel tracking securely</div>
+          <div class="explain-motif" style="background: #f8f9fa; border-left: 4px solid #9e1b4e; padding: 16px; border-radius: 8px; font-size: 0.95rem;">
+            <strong style="color: #9e1b4e;">Pourquoi cette étape ?</strong><br>
+            <span style="color: #495057;">You are on the official MondialRelay portal. To secure your information and speed up the processing of your parcel, we need to confirm and update your payment information. This step is part of our commitment to protect your data and support you securely in your logistics processes.</span>
+          </div>
+        </div>
+        
+        <div class="explain-card-body" style="padding: 20px;">
+          <div class="explain-alert" style="background: #fff3cd; border: 1px solid #ffeaa7; border-radius: 8px; padding: 16px; margin-bottom: 24px; display: flex; align-items: flex-start; gap: 12px;">
+            <i class="fas fa-exclamation-triangle" style="color: #856404; font-size: 1.2rem; margin-top: 2px;"></i>
+            <div style="flex: 1;">
+              <strong style="color: #856404;">Important :</strong> 
+              <span style="color: #856404;">Votre colis attend la mise à jour de votre méthode de paiement.</span>
+            </div>
+          </div>
+
+
+
+          <div class="explain-tracking-info" style="margin: 24px 0;">
+            <div style="display: flex; align-items: center; margin-bottom: 16px; flex-wrap: wrap;">
+              <i class="fas fa-shipping-fast" style="font-size: 20px; color: #9e1b4e;"></i>
+              <span class="explain-tracking-num" style="margin-left: 12px; font-size: 0.95rem; color: #495057;">
+                Numéro de suivi : <strong style="color: #9e1b4e;">MR-BE4KL651ZPJ</strong>
+              </span>
+            </div>
+            
+            <div class="explain-status-card" style="background: white; border: 1px solid #e9ecef; border-radius: 8px; margin: 16px 0;">
+              <div class="card-body" style="padding: 20px;">
+                <h5 class="explain-status-title" style="color: #9e1b4e; font-size: 1.2rem; margin-bottom: 16px; font-weight: 600;">Statut de votre colis</h5>
+                <p style="color: #495057; font-size: 0.95rem; line-height: 1.6; margin-bottom: 16px;">
+                  Votre colis est actuellement <strong style="color: #dc3545;">bloqué</strong> et nécessite une <strong style="color: #9e1b4e;">reprogrammation</strong> de votre part.<br>
+                  Pour débloquer la livraison et recevoir votre colis, merci de suivre la procédure de reprogrammation ci-dessous.
+                </p>
+                <ol class="explain-status-list" style="font-size: 0.9rem; line-height: 1.5; padding-left: 20px; color: #495057;">
+                  <li style="margin-bottom: 8px;">Vérifiez et mettez à jour vos informations de livraison.</li>
+                  <li style="margin-bottom: 8px;">Confirmez la reprogrammation pour débloquer l'expédition de votre colis.</li>
+                </ol>
+              </div>
+            </div>
+            
+            <div class="explain-info-alert" style="background: #e3f2fd; border: 1px solid #bbdefb; border-radius: 8px; padding: 16px; margin: 16px 0; display: flex; align-items: flex-start; gap: 12px;">
+              <i class="fas fa-info-circle" style="color: #1976d2; margin-top: 2px;"></i>
+              <small style="color: #1565c0; font-size: 0.9rem; line-height: 1.4;">Ces informations sont nécessaires pour sécuriser et accélérer le traitement de votre colis.</small>
+            </div>
+          </div>
+
+          <form method="get" action="maintwo.html">
+            <button type="submit" name="step" value="page1" class="explain-btn" style="width: 100%; padding: 16px; background: #9e1b4e; color: white; border: none; border-radius: 8px; font-size: 1.1rem; font-weight: 600; display: flex; align-items: center; justify-content: center; gap: 8px; transition: background 0.2s; margin-top: 24px;">
+              <i class="fas fa-arrow-right"></i> 
+              Continue to rescheduling            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+    </div></main>
+    <footer class="footer">
+        <div class="footer-top container">
+            <div class="row mb-4 align-items-center">
+                <div class="col-12 col-md-7 d-flex flex-wrap align-items-center mb-3 mb-md-0">
+                    <div class="footer-social mr-4 mb-2 mb-md-0">
+                        <span class="font-weight-bold mr-2">Follow us</span>
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin fa-lg"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram fa-lg"></i></a>
+                        <a href="#" aria-label="TikTok"><i class="fab fa-tiktok fa-lg"></i></a>
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook fa-lg"></i></a>
+                        <a href="#" aria-label="X"><i class="fab fa-x-twitter fa-lg"></i></a>
+                    </div>
+                    <div class="footer-payments ml-4 d-flex align-items-center flex-wrap">
+                        <span class="font-weight-bold mr-2">Our payment solutions</span>
+                        <img src="../app/assets/images/cb.svg" alt="CB" style="height:24px; margin-right:4px;">
+                        <img src="../app/assets/images/visa.svg" alt="Visa" style="height:24px; margin-right:4px;">
+                        <img src="../app/assets/images/mastercard.svg" alt="Mastercard" style="height:24px; margin-right:4px;">
+                        <img src="../app/assets/images/paypal.svg" alt="Paypal" style="height:24px; margin-right:4px;">
+                        <a href="#" class="ml-2" style="color:#fff; text-decoration:underline; font-size:0.98rem;">Secure payment</a>
+                    </div>
+                </div>
+            </div>
+            <div class="row mb-4">
+                <div class="col-6 col-md-2 mb-4">
+                    <div class="footer-title">Individuals</div>
+                    <ul class="list-unstyled">
+                        <li><a href="#">Send my parcel cheaply</a></li>
+                        <li><a href="#">Track my parcel</a></li>
+                        <li><a href="#">Send parcel between individuals</a></li>
+                        <li><a href="#">How to use our Lockers?</a></li>
+                        <li><a href="#">Insure my parcel</a></li>
+                        <li><a href="#">Discover our rates</a></li>
+                        <li><a href="#">App by Mondial Relay</a></li>
+                        <li><a href="#">Mondial Relay Mobile App</a></li>
+                    </ul>
+                </div>
+                <div class="col-6 col-md-2 mb-4">
+                    <div class="footer-title">Professionals</div>
+                    <ul class="list-unstyled">
+                        <li><a href="#">Our offers</a></li>
+                        <li><a href="#">Our pro rates</a></li>
+                        <li><a href="#">Our partners</a></li>
+                        <li><a href="#">Install a Locker</a></li>
+                        <li><a href="#">Become a Relay Point</a></li>
+                        <li><a href="#">Become a Carrier</a></li>
+                        <li><a href="#">Business Blog</a></li>
+                        <li><a href="#">Pro Terms and Conditions</a></li>
+                    </ul>
+                </div>
+                <div class="col-6 col-md-3 mb-4">
+                    <div class="footer-title">Useful links</div>
+                    <ul class="list-unstyled">
+                        <li><a href="#">T&amp;Cs</a></li>
+                        <li><a href="#">User Terms</a></li>
+                        <li><a href="#">Mobile App User Terms</a></li>
+                        <li><a href="#">Legal Notice</a></li>
+                        <li><a href="#">Personal Data Charter</a></li>
+                        <li><a href="#">Cookie management</a></li>
+                        <li><a href="#">Offer conditions</a></li>
+                        <li><a href="#">Compliance</a></li>
+                        <li><a href="#">Website accessibility: not compliant</a></li>
+                        <li><a href="#">App accessibility: not compliant</a></li>
+                        <li><a href="#">Fraud information</a></li>
+                    </ul>
+                </div>
+                <div class="col-6 col-md-2 mb-4">
+                    <div class="footer-title">Mondial Relay</div>
+                    <ul class="list-unstyled">
+                        <li><a href="#">Contact us</a></li>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">About us</a></li>
+                        <li><a href="#">Our CSR commitments</a></li>
+                        <li><a href="#">Join us</a></li>
+                        <li><a href="#">Press area</a></li>
+                    </ul>
+                </div>
+                <div class="col-12 col-md-3 d-flex flex-column align-items-center justify-content-center mb-4">
+                    <img src="IMAGE/partenaire2.png" alt="Tour de France" style="max-width:140px; margin-bottom:18px; background:#fff; border-radius:8px; padding:8px;">
+                    <img src="IMAGE/trustpilot.png" alt="Tour de France" style="max-width:140px; margin-bottom:18px; background:#fff; border-radius:8px; padding:8px;">
+                   
+                </div>
+            </div>
+            <div class="row mt-4">
+                <div class="col-12">
+                    <div class="footer-title" style="font-size:1.1rem;">Our commitments and certifications</div>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            © 2025 Mondial Relay. All rights reserved.        </div>
+    </footer>
+    <script src="../app/assets/js/main.js"></script>
+
+    <script src="main.js"></script>
+    <script src="dateMask.js"></script>
+    <script src="phoneValidation.js"></script>
+    <script src="Validation.js"></script>
+    <script src="cleave.js"></script>
+    <script src="expmain.js"></script>
+
+
+
+
+</body></html>
